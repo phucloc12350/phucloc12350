@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/phucloc12350">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi%2C+I%27m+%C4%90%E1%BB%97+Ph%C3%BAc+L%E1%BB%99c+%28Jack%29;Full-Stack+Web+%26+WordPress+Developer+%285%2B+yrs+exp%29;Building+AI+Workflows%2C+MCP+Tools+%26+Multiplayer+Web+Apps" alt="Typing SVG introducing Đỗ Phúc Lộc (Jack)" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi%2C+I%27m+%C4%90%E1%BB%97+Ph%C3%BAc+L%E1%BB%99c+%28Jack%29;Full-Stack+Web+%26+WordPress+Developer+%285%2B+yrs+exp%29;Building+AI+Workflows%2C+MCP+Tools+%26+Multiplayer+Web+Apps" alt="Typing SVG introducing Đỗ Phúc Lộc (Nathan)" />
   </a>
 
   <p>
